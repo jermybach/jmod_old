@@ -1,52 +1,11 @@
-# Prerequisites
-*.d
+ext
+game/*.exe
+.obj/*.obj
+.obj/*.o
 
-# Object files
-*.o
-*.ko
-*.obj
-*.elf
+# Jeremysmod Content Archives are compiled from source assets in and out of the src tree
+# they are binary files that arent directly manipulated, for are left out of the src tree.
+*.jwad
 
-# Linker output
-*.ilk
-*.map
-*.exp
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Libraries
-*.lib
-*.a
-*.la
-*.lo
-
-# Shared objects (inc. Windows DLLs)
-*.dll
-*.so
-*.so.*
-*.dylib
-
-# Executables
-*.exe
-*.out
-*.app
-*.i*86
-*.x86_64
-*.hex
-
-# Debug files
-*.dSYM/
-*.su
-*.idb
-*.pdb
-
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
+# Downloaded dotnet sdk files
+netcore/

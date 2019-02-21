@@ -1,0 +1,9 @@
+C:\Users\jerem\Documents\jmod\jmbind\bin\x64\Debug\netstandard2.0\jmbind.deps.json
+C:\Users\jerem\Documents\jmod\jmbind\bin\x64\Debug\netstandard2.0\jmbind.dll
+C:\Users\jerem\Documents\jmod\jmbind\bin\x64\Debug\netstandard2.0\jmbind.pdb
+C:\Users\jerem\Documents\jmod\jmbind\obj\x64\Debug\netstandard2.0\jmbind.csprojAssemblyReference.cache
+C:\Users\jerem\Documents\jmod\jmbind\obj\x64\Debug\netstandard2.0\jmbind.csproj.CoreCompileInputs.cache
+C:\Users\jerem\Documents\jmod\jmbind\obj\x64\Debug\netstandard2.0\jmbind.AssemblyInfoInputs.cache
+C:\Users\jerem\Documents\jmod\jmbind\obj\x64\Debug\netstandard2.0\jmbind.AssemblyInfo.cs
+C:\Users\jerem\Documents\jmod\jmbind\obj\x64\Debug\netstandard2.0\jmbind.dll
+C:\Users\jerem\Documents\jmod\jmbind\obj\x64\Debug\netstandard2.0\jmbind.pdb
